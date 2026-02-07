@@ -32,5 +32,4 @@ http://127.0.0.1:8000/
 ## Author
 Gurgen Im  
 https://github.com/gurgenaim2124
-Gurgen Im  
-https://github.com/gurgenaim2124
+
